@@ -13,3 +13,6 @@ Each browser gets its own private demo workspace, seeded on first visit. "Reset 
 Live: https://ahmed-hussien-samples.github.io/roster-hr-sample/
 
 Run: `cd web && npm i && VITE_API_URL=<api url> npm run dev`. API secrets: DATABASE_URL, ADMIN_KEY, SESSION_SECRET. Demo-only password hashing, not for real accounts.
+
+## Image credits
+Photo: "Open Plan Office of Editors in Seznam cz.jpg", CC0, https://commons.wikimedia.org/wiki/File:Open_Plan_Office_of_Editors_in_Seznam_cz.jpg (login and dashboard banner).
