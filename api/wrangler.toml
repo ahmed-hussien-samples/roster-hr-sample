@@ -1,0 +1,10 @@
+name = "roster-api"
+main = "src/worker.ts"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+[vars]
+ALLOWED_ORIGINS = "https://ahmed-hussien-samples.github.io,http://localhost:5173,http://localhost:4173"
+
+[define]
+"import.meta.env.BASE_URL" = '"/"'

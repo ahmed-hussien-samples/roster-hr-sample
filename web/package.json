@@ -4,10 +4,8 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node server/index.ts & vite --host",
+    "dev": "vite --host",
     "build": "vite build",
-    "start": "node server/index.ts",
-    "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
@@ -18,21 +16,16 @@
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-router-dom": "^6.28.0",
-    "tailwind-merge": "^2.5.4",
-    "sql.js": "^1.12.0",
-    "buffer": "^6.0.3"
+    "tailwind-merge": "^2.5.4"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.0.0",
-    "@types/express": "^4.17.21",
     "@types/node": "^22.0.0",
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",
     "@vitejs/plugin-react": "^4.3.3",
     "tailwindcss": "^4.0.0",
     "typescript": "^5.6.3",
-    "vite": "^6.0.0",
-    "vitest": "^2.1.5",
-    "@types/sql.js": "^1.4.9"
+    "vite": "^6.0.0"
   }
 }
